@@ -1,0 +1,3 @@
+[submodule "libs/core"]
+	path = libs/core
+	url = file:///c/Users/ASUS/git-labs/lab7-submodules/project-core.git
